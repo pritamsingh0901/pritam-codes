@@ -1,5 +1,17 @@
-# Object file
-*.o
-
-# Ada Library Information
-*.ali
+node_modules/
+.next/
+out/
+.env.local
+.env*.local
+.vercel/
+*.log
+.DS_Store
+data/*.json
+test-results/
+playwright-report/
+# Word lock files
+~$*
+# Design-tool local state
+.impeccable/
+# Supplied reference document (not project source)
+Progress Report Guidelines.docx

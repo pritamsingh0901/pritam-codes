@@ -1,0 +1,28 @@
+{
+  "name": "local-event-venue-accessibility-aggregator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Event & Venue Accessibility Aggregator (NTCC Project) — Next.js + Neon, hosted on Vercel",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:seed": "node scripts/seed.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "lucide-react": "^0.469.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "vitest": "^5.1.2"
+  }
+}
